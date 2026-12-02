@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fourfold Acres — Four Seasons, One Garden</title>
+<meta name="viewport" content="width=1280">
+<style>
+  html, body { margin: 0; padding: 0; background: #2b3a2a; }
+  body { display: flex; flex-direction: column; align-items: center; }
+  canvas { width: 1280px; height: 720px; display: block; background: #f7f0dd; }
+  #note { color: #f7f0dd; font: 13px system-ui, sans-serif; padding: 6px 12px; max-width: 1280px; }
+  #selftest { color: #ffe95e; font: bold 13px system-ui, sans-serif; padding: 2px 12px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="note"></div>
+<div id="selftest"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
